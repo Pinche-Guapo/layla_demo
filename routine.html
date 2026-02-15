@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layla | Routine</title>
+    <meta name="description" content="Layla's interactive daily routine." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">LAYLA</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">Story</a>
+        <a class="nav-link" href="routine.html">Routine</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="section reveal">
+        <p class="eyebrow">OPERATIONS</p>
+        <h2>Daily Routine, Filtered by Shift</h2>
+        <p class="sub">Choose a shift to focus the schedule.</p>
+
+        <div class="schedule-controls" id="scheduleControls">
+          <button class="tab-btn is-on" data-shift="all" type="button">All</button>
+          <button class="tab-btn" data-shift="morning" type="button">Morning</button>
+          <button class="tab-btn" data-shift="afternoon" type="button">Afternoon</button>
+          <button class="tab-btn" data-shift="night" type="button">Night</button>
+        </div>
+
+        <div class="schedule-list" id="scheduleList">
+          <article class="slot" data-shift="morning">
+            <h4>08:00 - Sunbeam Briefing</h4>
+            <p>Window seat occupancy and bird observation begins.</p>
+          </article>
+          <article class="slot" data-shift="morning">
+            <h4>09:00 - Breakfast QA</h4>
+            <p>Performs texture and freshness audit on food bowl.</p>
+          </article>
+          <article class="slot" data-shift="afternoon">
+            <h4>13:30 - Midday Recovery Nap</h4>
+            <p>Long-form nap with tail twitch diagnostics.</p>
+          </article>
+          <article class="slot" data-shift="afternoon">
+            <h4>16:20 - Hallway Sprint Session</h4>
+            <p>Short agility bursts to maintain elite reflexes.</p>
+          </article>
+          <article class="slot" data-shift="night">
+            <h4>21:40 - Sofa Occupancy Control</h4>
+            <p>Claims premium cushion before humans arrive.</p>
+          </article>
+          <article class="slot" data-shift="night">
+            <h4>23:10 - Zoomies Grand Finale</h4>
+            <p>Final high-speed route mapping before bedtime.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <h2>Photo of the Shift</h2>
+        <figure class="hero-photo-frame">
+          <img class="hero-photo" src="assets/cat/cat-2.jpeg" alt="Layla routine photo" />
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Routine engine updated in real time by Layla.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
